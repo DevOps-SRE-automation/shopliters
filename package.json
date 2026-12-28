@@ -1,0 +1,22 @@
+{
+  "name": "dairy-products-api",
+  "version": "1.0.0",
+  "description": "Node.js REST API for dairy products, categories, and nutrition information backed by Microsoft SQL Server",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:init": "node src/init-db.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@azure/identity": "^4.7.0",
+    "@azure/keyvault-secrets": "^4.9.0",
+    "dotenv": "^16.4.7",
+    "mssql": "^11.0.1"
+  }
+}
